@@ -28,7 +28,7 @@ KindleDrop replaces that workflow with a simple **drop-and-send** flow right fro
 
 ## Download & Install
 
-1. Open the [Releases page](https://github.com/apox889/KindleDrop/releases) and download the latest `KindleDrop-v*.apk` *(if the repo is private, sign into GitHub on your phone browser or the GitHub app first)*.
+1. Open the [Releases page](https://github.com/apox889/KindleDrop/releases) and download the latest `KindleDrop-v*.apk`.
 2. Open the APK on your Android phone (Android **8.0 / API 26+**).
 3. Allow **"Install unknown apps"** for your browser or file manager if prompted, then tap **Install**.
 
